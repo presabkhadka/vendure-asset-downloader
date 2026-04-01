@@ -7,7 +7,7 @@ const baseUrl = ''
 async function assetDownloader() {
   await Promise.all(
     assetSource.map(async (url) => {
-      await fetch(url).then(res => {
+      fetch(url).then(res => {
         const assetName = res.url.split(baseUrl)[1]
         fs.promises.mkdir('./assets/', { recursive: true })
         const filename = path.join('./assets/', assetName)
