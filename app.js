@@ -1,12 +1,12 @@
 const fs = require('node:fs')
 const path = require('node:path')
 
-const items = []
+const assetSource = []
 const baseUrl = ''
 
 async function assetDownloader() {
   await Promise.all(
-    items.map(async (url) => {
+    assetSource.map(async (url) => {
       await fetch(url).then(res => {
         const assetName = res.url.split(baseUrl)[1]
         fs.promises.mkdir('./assets/', { recursive: true })
