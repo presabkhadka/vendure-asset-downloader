@@ -1,3 +1,4 @@
 # vendure-asset-downloader
 
-downloads all the assets given its source.
+1. Put source of the assets you want to download in assetSource array and put baseurl of your project include /assets/ there.
+2. node app.js
